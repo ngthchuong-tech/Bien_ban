@@ -36,21 +36,18 @@ Mỗi lần sửa `Code.gs` phải triển khai lại (Triển khai > Quản lý
 Cài đặt chỉ lưu trên trình duyệt của máy đó. Khi dùng máy khác phải nhập lại.
 
 ### 5. Nhập danh bạ
-Vào **Danh bạ**, dán danh sách (mỗi dòng: `Đơn vị | Họ và tên | Chức danh`, copy từ Excel cũng được), rồi bấm **Lưu danh bạ lên máy chủ**. Khi lập biên bản, gõ tên người sẽ có gợi ý và chức danh tự điền.
+Vào **Danh mục**, mục 5, bấm **Tải lên file Excel** (cột Cảng, Ban, Bộ phận, Tên nhân viên). Không đưa file danh sách nhân viên vào repo này vì repo công khai.
 
 ## Cách dùng hằng ngày
 
-- **Biên bản mới**: bấm **Mới**, nhập thông tin, tích chọn và gõ nội dung. Phần xem trước bên phải là bản sẽ in.
-- **Lưu**: bấm **Lưu phiên bản**. Mỗi lần lưu tạo thêm một phiên bản, bản cũ không bị mất.
-- **Sửa biên bản cũ**: vào **Danh sách**, bấm **Mở**. Muốn lấy một biên bản cũ làm mẫu cho bản mới, bấm **Làm mẫu**.
-- **In / PDF**: bấm **In / PDF**, chọn máy in hoặc "Lưu dưới dạng PDF".
-- **Nháp**: trang tự lưu nháp trên máy mỗi khi nhập. Nếu đóng nhầm hoặc mất mạng, mở lại sẽ có nháp để tiếp tục.
+- **Biên bản mới**: bấm **Biên bản mới**, chọn cảng và loại biên bản. Vị trí, thiết bị, cầu bến của cảng có sẵn thành dòng; dòng để trống không in ra.
+- **Thêm người**: gõ vài chữ của tên vào ô của vị trí rồi Enter. Bấm nút "có mặt" cạnh tên để đổi thành "không có mặt".
+- **Vị trí, thiết bị mới**: gõ vào dòng trống cuối mỗi bộ phận.
+- **Tìm nhanh (F2)**: gõ vị trí rồi Enter, hoặc gõ liền `điều độ b1: vững`.
+- **Nội dung phát sinh**: bấm **Thêm mục kiểm tra** (ghi chữ, bảng, người theo vị trí, công ty).
+- **Lưu**: biên bản tự lưu trên máy. Muốn mở ở máy khác thì **Lưu lên máy chủ** hoặc **Tải file làm việc**.
 
 ## Lưu ý bảo mật
 - Repo này **công khai**, nên không đưa mã PIN, địa chỉ `/exec` hoặc dữ liệu biên bản vào code.
 - Dữ liệu biên bản chỉ nằm trong Google Sheet của bạn. Chỉ người có PIN mới ghi/đọc được.
 - Muốn đổi PIN: sửa biến `moi` trong hàm `doiPin()` rồi chạy hàm đó.
-
-## Việc chưa có (v2)
-- Xuất file Word (.docx).
-- Nhiều người cùng dùng với tài khoản riêng.
